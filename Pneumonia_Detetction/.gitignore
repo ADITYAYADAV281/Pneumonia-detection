@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files (large)
+*.h5
+*.hdf5
+*.joblib
+*.pkl
+*.pt
+*.pth
+
+# Data files
+*.npy
+*.npz
+
+# Images (large datasets)
+train/
+test/
+val/
+train_preprocessed/
+test_preprocessed/
+val_preprocessed/
+*.jpg
+*.jpeg
+*.png
+!requirements.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+logs/
+*.log
+outputs/
+results/
+
+# TensorBoard
+runs/
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
